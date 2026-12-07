@@ -6,4 +6,4 @@ Projects on data preparation, predictive modelling, and recommendation systems.
 - [Neural Networks](neural-networks/) compares network architectures, training settings, and regularization for the mission interruption task.
 - [Bike Demand Classification](bike-demand-classification/) uses decision trees to classify hourly bike rental demand in Seoul. The notebook also includes a used-car price regression study.
 - [Unsupervised Learning](unsupervised-learning/) explores movie similarity and clustering, then builds recommendations from movie metadata and user ratings.
-- [Heuristic Search for the Travelling Salesperson Problem](assignment4/) compares nearest neighbour, simulated annealing, and a genetic algorithm on TSPLIB benchmarks.
+- [Heuristic Search for the Travelling Salesperson Problem](heuristic-search-tsp/) compares nearest neighbour, simulated annealing, and a genetic algorithm on TSPLIB benchmarks.
